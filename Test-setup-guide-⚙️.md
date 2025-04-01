@@ -20,7 +20,8 @@
   - ip: `10.29.4.197`
 * **Lenovo - lidar consumer** (ssh/ultra vnc)
   - login: `lenovo`
-  - pass: `husarion`
+  - pass (ssh): `husarion`
+  - pass (vnc): `kti`
   - ip management: `10.29.4.196`
 
 ## [OLD] Logins for Master Thesis - the diagram is not fully the same
