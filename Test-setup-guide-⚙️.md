@@ -1,7 +1,29 @@
 # Test setup
 ![test_setup](https://github.com/user-attachments/assets/c303ac64-93dd-44a6-8190-ab1f5ed1d01e)
 
-## Logins for Master Thesis - the diagram is not fully the same
+## Logins for Master Thesis - testbed changed - mikrotiks and attenuator at the rrh side
+* **attenuator** (webapp)
+  - login: `admin`
+  - pass: `admin`
+  - ip: `10.29.4.194`
+* **Mikrotik MNG** (WinBox)
+  - login: `admin`
+  - pass: `kti`
+  - ip: `10.29.4.129`
+* **Mikrotik 5G** (WinBox)
+  - login: `admin`
+  - pass: `kti`
+  - ip: `10.29.4.121`
+* **Amarisoft Classic** (ssh)
+  - login: `root`
+  - pass: `toor`
+  - ip: `10.29.4.197`
+* **Lenovo - lidar consumer** (ssh/ultra vnc)
+  - login: `lenovo`
+  - pass: `husarion`
+  - ip management: `10.29.4.196`
+
+## [OLD] Logins for Master Thesis - the diagram is not fully the same
 * **attenuator** (webapp)
   - login: `admin`
   - pass: `admin`
@@ -32,7 +54,7 @@ We cannot connect MUM to mikrotik because there would be hazard, unambiguity whi
   - ip: `10.15.20.238`
 * **Ouster LIDAR** (webapp)
   - ip: `10.15.20.220` (z MUM dhcp)
-## Logins old 
+## [OLD] Logins
 * **attenuator** (webapp)
   - login: `admin`
   - pass: `admin`
