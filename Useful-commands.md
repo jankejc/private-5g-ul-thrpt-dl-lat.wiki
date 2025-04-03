@@ -1,0 +1,17 @@
+# Mikrotik API to turn on/off interface in python
+```
+import request
+# turn off mikrotik interface
+requests.patch('[http://10.29.4.129/rest/interface/ethernet?name=ether23'](http://10.29.16.33/rest/interface/ethernet?name=ether23%27), auth=('login', 'pass'), json={"disabled": "yes"})
+print(a.text)
+ 
+# turn on mikrotik interface
+requests.patch('[http://10.29.4.129/rest/interface/ethernet?name=ether23'](http://10.29.16.33/rest/interface/ethernet?name=ether23%27), auth=('login', 'pass'), json={"disabled": "no"})
+```
+
+#  NTP synchronization
+```
+sudo nano /etc/chrony/chrony.conf
+pool ntp.task.gda.pl               iburst prefer
+sudo systemctl restart chronyd
+```
