@@ -10,8 +10,16 @@ requests.patch('[http://10.29.4.129/rest/interface/ethernet?name=ether23'](http:
 ```
 
 #  NTP synchronization
+**LENOVO**
 ```
 sudo nano /etc/chrony/chrony.conf
 pool ntp.task.gda.pl               iburst prefer
+sudo systemctl restart chronyd
+```
+
+**Amarisoft**
+```
+sudo nano /etc/chrony.conf
+pool ntp.task.gda.pl               iburst
 sudo systemctl restart chronyd
 ```
