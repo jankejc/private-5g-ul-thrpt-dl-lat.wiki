@@ -9,7 +9,7 @@ print(a.text)
 requests.patch('[http://10.29.4.129/rest/interface/ethernet?name=ether23'](http://10.29.16.33/rest/interface/ethernet?name=ether23%27), auth=('login', 'pass'), json={"disabled": "no"})
 ```
 
-#  NTP synchronization
+#  Chrony NTP synchronization
 **LENOVO**
 ```
 sudo nano /etc/chrony/chrony.conf
