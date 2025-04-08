@@ -4,3 +4,4 @@ Welcome to my Wiki!
 * [Amarisoft configuration 🛠️](https://github.com/jankejc/private-5g-ul-thrpt-dl-lat/wiki/Amarisoft-configuration-%F0%9F%9B%A0%EF%B8%8F)
 * [Configuration parameters (Chat) explanation 📒](https://github.com/jankejc/private-5g-ul-thrpt-dl-lat/wiki/Configuration-parameters-(Chat)-explanation)
 * [PCAP Compression (Chat)](https://github.com/jankejc/private-5g-ul-thrpt-dl-lat/wiki/PCAP-Compression)
+* [Useful commands](https://github.com/jankejc/private-5g-ul-thrpt-dl-lat/wiki/Useful-commands)
