@@ -23,3 +23,8 @@ sudo nano /etc/chrony.conf
 pool ntp.task.gda.pl               iburst
 sudo systemctl restart chronyd
 ```
+
+# Copy only pings, not pcaps
+```
+rsync -av --include='*/' --include='*ping*.log' --exclude='*' lenovo@10.29.4.196:path path
+```
