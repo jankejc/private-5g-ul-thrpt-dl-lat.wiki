@@ -28,3 +28,13 @@ sudo systemctl restart chronyd
 ```
 rsync -av --include='*/' --include='*ping*.log' --exclude='*' lenovo@10.29.4.196:path path
 ```
+
+# Compression of the directory (not for pcaps)
+```
+tar -I zstd -cvf archive.tar.zst directory
+```
+## Decompression
+```
+unzstd -c archive.tar.zst > archive.tar
+tar -xvf archive.tar
+```
