@@ -30,6 +30,7 @@ rsync -av --include='*/' --include='*ping*.log' --exclude='*' lenovo@10.29.4.196
 ```
 
 # Compression of the directory (not for pcaps)
+## Compression
 ```
 tar -I zstd -cvf archive.tar.zst directory
 ```
