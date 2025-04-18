@@ -44,3 +44,8 @@ tar -xvf archive.tar
 ```
 /root/mme/lte_init.sh enp0s31f6 enp0s20f0u9
 ```
+
+# PCAPs for one-way delay
+```
+sudo tcpdump -ni any src host 192.168.123.1 or 192.168.123.2 or 192.168.124.2 -w file.pcap
+```
