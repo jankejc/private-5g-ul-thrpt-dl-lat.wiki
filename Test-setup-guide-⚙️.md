@@ -24,8 +24,8 @@
   - pass (vnc): `kti`
   - ip management: `10.29.4.196`
 
-enp92s0 - internal if
-enx74da38d933e7 - management if
+enp92s0 - internal if | 
+enx74da38d933e7 - management if |
 enx74da38d9318d - mirror if
 
 * **Ouster LIDAR** (webapp)
