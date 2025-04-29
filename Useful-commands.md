@@ -40,6 +40,11 @@ unzstd -c archive.tar.zst > archive.tar
 tar -xvf archive.tar
 ```
 
+# Compression of pcaps
+```
+find dir_name/ -type f -name "*.pcap" -exec gzip --fast {} \;
+```
+
 # Redirect traffic
 ```
 /root/mme/lte_init.sh enp0s31f6 enp0s20f0u3
