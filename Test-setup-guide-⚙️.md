@@ -23,6 +23,11 @@
   - pass (ssh): `husarion`
   - pass (vnc): `kti`
   - ip management: `10.29.4.196`
+
+enp92s0 - internal if
+enx74da38d933e7 - management if
+enx74da38d9318d - mirror if
+
 * **Ouster LIDAR** (webapp)
   - Po włączeniu serwera proxy w przeglądarce na 10.29.4.129 port 8080, można bezpośrednio łączyć się z adresem 10.15.20.10. Przykładowa konfiguracja na Firefoxa: 
 ![image](https://github.com/user-attachments/assets/f15dff0c-c631-434a-b578-8bdb69a9eef0)
