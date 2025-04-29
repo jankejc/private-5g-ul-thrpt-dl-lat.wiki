@@ -42,7 +42,7 @@ tar -xvf archive.tar
 
 # Redirect traffic
 ```
-/root/mme/lte_init.sh enp0s31f6 enp0s20f0u9
+/root/mme/lte_init.sh enp0s31f6 enp0s20f0u3
 ```
 
 # PCAPs for one-way delay
