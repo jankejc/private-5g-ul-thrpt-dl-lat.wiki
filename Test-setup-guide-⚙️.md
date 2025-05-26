@@ -93,7 +93,7 @@ We cannot connect MUM to mikrotik because there would be hazard, unambiguity whi
 ### Port forwarding
 Because of the address translation on Amarisoft Classic there was a need to set port forwarding. Thanks to this Siemens SC can commnicate with the other Siemens (MUM) through sending data to Amarisoft Classic on specific port. The command that makes it possible was executed on Amarisoft Classic and looks like below:
 
-`iptables -t nat -A PREROUTING -d 10.29.4.193/32 -p udp -m udp --dport 4789 -j DNAT --to-destination 192.168.2.2:4789`
+`iptables -t nat -A PREROUTING -d 10.29.4.197/32 -p udp -m udp --dport 4789 -j DNAT --to-destination 192.168.2.2:4789`
 
 ## Starting the setup
 1. Check if attenuator has good configuration (eg. attenuation: -10 db, frequency: 3950 MHz)
