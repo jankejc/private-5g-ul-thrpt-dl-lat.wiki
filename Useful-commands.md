@@ -49,6 +49,8 @@ find dir_name/ -type f -name "*.pcap" -exec gzip --fast {} \;
 ```
 /root/mme/lte_init.sh enp0s31f6 enp0s20f0u3
 ```
+![image](https://github.com/user-attachments/assets/6d091270-9077-4b5e-8133-7709b40b7ba2)
+
 
 # PCAPs for one-way delay
 ```
