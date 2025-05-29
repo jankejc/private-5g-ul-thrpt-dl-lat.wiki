@@ -14,6 +14,9 @@
   - login: `admin`
   - pass: `kti`
   - ip: `10.29.4.121`
+  - packet sniffer 
+![image](https://github.com/user-attachments/assets/8d43b382-fbb7-4a98-98db-bd29ea3b400f)
+
 * **Amarisoft Classic** (ssh)
   - login: `root`
   - pass: `toor`
